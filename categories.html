@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Categories — Admin — Goran Kolouch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .admin-wrapper { display: flex; min-height: 100vh; }
+    .admin-content { flex: 1; margin-left: 260px; padding: 2rem; background: var(--light-grey); min-height: 100vh; }
+    .category-row { display: flex; justify-content: space-between; align-items: center; padding: 1rem; background: var(--white); border-radius: var(--radius-md); margin-bottom: 0.75rem; border: 1px solid var(--border-grey); }
+    @media (max-width: 1024px) { .admin-sidebar { display: none; } .admin-content { margin-left: 0; } }
+  </style>
+
+<meta property="og:title" content="Goran Kolouch">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="admin-page">
+  <div class="admin-wrapper">
+    <aside class="admin-sidebar">
+      <div style="padding: 0 1.5rem 1.5rem; border-bottom: 1px solid var(--border-grey); margin-bottom: 1rem;">
+        <a href="../index.html" class="nav-logo" style="font-size: 1.125rem;">Goran<span>.</span></a>
+        <div style="font-size: 0.75rem; color: var(--mid-grey); margin-top: 0.25rem;">Content Management</div>
+      </div>
+      <a href="dashboard.html"><i class="ri-dashboard-line"></i> Dashboard</a>
+      <a href="publications.html"><i class="ri-article-line"></i> Publications</a>
+      <a href="media.html"><i class="ri-image-line"></i> Media</a>
+      <a href="categories.html" class="active"><i class="ri-folder-line"></i> Categories</a>
+      <a href="settings.html"><i class="ri-settings-3-line"></i> Settings</a>
+      <div style="margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--border-grey);">
+        <a href="#" class="admin-logout"><i class="ri-logout-box-line"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="admin-content">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; flex-wrap: wrap; gap: 1rem;">
+        <div>
+          <h1 style="font-size: 1.5rem;">Categories</h1>
+          <p style="color: var(--mid-grey); font-size: 0.9375rem;">Manage research categories and topics.</p>
+        </div>
+        <button class="btn btn-primary" onclick="alert('Add category functionality would be implemented here')"><i class="ri-add-line"></i> Add Category</button>
+      </div>
+
+      <div class="admin-card">
+        <div class="category-row">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <i class="ri-scales-3-line" style="font-size: 1.25rem; color: var(--gold);"></i>
+            <div>
+              <div style="font-weight: 600;">Human Rights</div>
+              <div style="font-size: 0.8125rem; color: var(--mid-grey);">12 publications</div>
+            </div>
+          </div>
+          <div style="display: flex; gap: 0.5rem;">
+            <a href="#" class="admin-btn admin-btn-edit">Edit</a>
+            <a href="#" class="admin-btn admin-btn-delete">Delete</a>
+          </div>
+        </div>
+
+        <div class="category-row">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <i class="ri-auction-line" style="font-size: 1.25rem; color: var(--deep-blue);"></i>
+            <div>
+              <div style="font-weight: 600;">Criminal Justice</div>
+              <div style="font-size: 0.8125rem; color: var(--mid-grey);">8 publications</div>
+            </div>
+          </div>
+          <div style="display: flex; gap: 0.5rem;">
+            <a href="#" class="admin-btn admin-btn-edit">Edit</a>
+            <a href="#" class="admin-btn admin-btn-delete">Delete</a>
+          </div>
+        </div>
+
+        <div class="category-row">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <i class="ri-government-line" style="font-size: 1.25rem; color: var(--gold);"></i>
+            <div>
+              <div style="font-weight: 600;">Public Policy</div>
+              <div style="font-size: 0.8125rem; color: var(--mid-grey);">10 publications</div>
+            </div>
+          </div>
+          <div style="display: flex; gap: 0.5rem;">
+            <a href="#" class="admin-btn admin-btn-edit">Edit</a>
+            <a href="#" class="admin-btn admin-btn-delete">Delete</a>
+          </div>
+        </div>
+
+        <div class="category-row">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <i class="ri-book-open-line" style="font-size: 1.25rem; color: var(--deep-blue);"></i>
+            <div>
+              <div style="font-weight: 600;">Law</div>
+              <div style="font-size: 0.8125rem; color: var(--mid-grey);">14 publications</div>
+            </div>
+          </div>
+          <div style="display: flex; gap: 0.5rem;">
+            <a href="#" class="admin-btn admin-btn-edit">Edit</a>
+            <a href="#" class="admin-btn admin-btn-delete">Delete</a>
+          </div>
+        </div>
+
+        <div class="category-row">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <i class="ri-building-4-line" style="font-size: 1.25rem; color: var(--gold);"></i>
+            <div>
+              <div style="font-weight: 600;">Governance</div>
+              <div style="font-size: 0.8125rem; color: var(--mid-grey);">6 publications</div>
+            </div>
+          </div>
+          <div style="display: flex; gap: 0.5rem;">
+            <a href="#" class="admin-btn admin-btn-edit">Edit</a>
+            <a href="#" class="admin-btn admin-btn-delete">Delete</a>
+          </div>
+        </div>
+
+        <div class="category-row">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <i class="ri-refresh-line" style="font-size: 1.25rem; color: var(--deep-blue);"></i>
+            <div>
+              <div style="font-weight: 600;">Institutional Reform</div>
+              <div style="font-size: 0.8125rem; color: var(--mid-grey);">5 publications</div>
+            </div>
+          </div>
+          <div style="display: flex; gap: 0.5rem;">
+            <a href="#" class="admin-btn admin-btn-edit">Edit</a>
+            <a href="#" class="admin-btn admin-btn-delete">Delete</a>
+          </div>
+        </div>
+
+        <div class="category-row">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <i class="ri-cpu-line" style="font-size: 1.25rem; color: var(--gold);"></i>
+            <div>
+              <div style="font-weight: 600;">Technology</div>
+              <div style="font-size: 0.8125rem; color: var(--mid-grey);">7 publications</div>
+            </div>
+          </div>
+          <div style="display: flex; gap: 0.5rem;">
+            <a href="#" class="admin-btn admin-btn-edit">Edit</a>
+            <a href="#" class="admin-btn admin-btn-delete">Delete</a>
+          </div>
+        </div>
+
+        <div class="category-row">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <i class="ri-file-list-3-line" style="font-size: 1.25rem; color: var(--deep-blue);"></i>
+            <div>
+              <div style="font-weight: 600;">Reports</div>
+              <div style="font-size: 0.8125rem; color: var(--mid-grey);">4 publications</div>
+            </div>
+          </div>
+          <div style="display: flex; gap: 0.5rem;">
+            <a href="#" class="admin-btn admin-btn-edit">Edit</a>
+            <a href="#" class="admin-btn admin-btn-delete">Delete</a>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../js/main.js"></script>
+</body>
+</html>

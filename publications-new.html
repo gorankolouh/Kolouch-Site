@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Publication — Admin — Goran Kolouch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .admin-wrapper { display: flex; min-height: 100vh; }
+    .admin-content { flex: 1; margin-left: 260px; padding: 2rem; background: var(--light-grey); min-height: 100vh; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .file-dropzone { border: 2px dashed var(--border-grey); border-radius: var(--radius-md); padding: 2rem; text-align: center; cursor: pointer; transition: all var(--transition-fast); }
+    .file-dropzone:hover { border-color: var(--gold); background: rgba(201, 162, 39, 0.03); }
+    @media (max-width: 1024px) {
+      .admin-sidebar { display: none; }
+      .admin-content { margin-left: 0; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+  </style>
+
+<meta property="og:title" content="Goran Kolouch">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="admin-page">
+  <div class="admin-wrapper">
+    <aside class="admin-sidebar">
+      <div style="padding: 0 1.5rem 1.5rem; border-bottom: 1px solid var(--border-grey); margin-bottom: 1rem;">
+        <a href="../index.html" class="nav-logo" style="font-size: 1.125rem;">Goran<span>.</span></a>
+        <div style="font-size: 0.75rem; color: var(--mid-grey); margin-top: 0.25rem;">Content Management</div>
+      </div>
+      <a href="dashboard.html"><i class="ri-dashboard-line"></i> Dashboard</a>
+      <a href="publications.html" class="active"><i class="ri-article-line"></i> Publications</a>
+      <a href="media.html"><i class="ri-image-line"></i> Media</a>
+      <a href="categories.html"><i class="ri-folder-line"></i> Categories</a>
+      <a href="settings.html"><i class="ri-settings-3-line"></i> Settings</a>
+      <div style="margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--border-grey);">
+        <a href="#" class="admin-logout"><i class="ri-logout-box-line"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="admin-content">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; flex-wrap: wrap; gap: 1rem;">
+        <div>
+          <h1 style="font-size: 1.5rem;">New Publication</h1>
+          <p style="color: var(--mid-grey); font-size: 0.9375rem;">Create a new research article or report.</p>
+        </div>
+        <a href="publications.html" class="btn btn-outline"><i class="ri-arrow-left-line"></i> Back to List</a>
+      </div>
+
+      <div class="admin-card">
+        <form>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pub-title">Title *</label>
+              <input type="text" id="pub-title" placeholder="Enter publication title" required>
+            </div>
+            <div class="form-group">
+              <label for="pub-category">Category *</label>
+              <select id="pub-category" required>
+                <option value="">Select category</option>
+                <option value="human-rights">Human Rights</option>
+                <option value="criminal-justice">Criminal Justice</option>
+                <option value="public-policy">Public Policy</option>
+                <option value="law">Law</option>
+                <option value="governance">Governance</option>
+                <option value="institutional-reform">Institutional Reform</option>
+                <option value="technology">Technology</option>
+                <option value="reports">Reports</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pub-date">Publication Date</label>
+              <input type="date" id="pub-date">
+            </div>
+            <div class="form-group">
+              <label for="pub-readtime">Estimated Read Time</label>
+              <input type="text" id="pub-readtime" placeholder="e.g., 15 min read">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="pub-excerpt">Short Abstract *</label>
+            <textarea id="pub-excerpt" placeholder="Write a brief summary of the publication..." style="min-height: 100px;" required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="pub-tags">Tags</label>
+            <input type="text" id="pub-tags" placeholder="Enter tags separated by commas">
+          </div>
+
+          <div class="form-group">
+            <label>Cover Image</label>
+            <div class="file-dropzone">
+              <i class="ri-image-add-line" style="font-size: 2.5rem; color: var(--mid-grey); display: block; margin-bottom: 0.75rem;"></i>
+              <p style="color: var(--mid-grey); margin-bottom: 0.5rem;">Drag and drop an image here, or click to browse</p>
+              <p style="font-size: 0.75rem; color: var(--mid-grey);">Recommended: 1200 x 800px, JPG or PNG</p>
+              <input type="file" accept="image/*" style="display: none;">
+            </div>
+            <div class="file-preview" style="margin-top: 0.5rem; font-size: 0.8125rem;"></div>
+          </div>
+
+          <div class="form-group">
+            <label>PDF Document</label>
+            <div class="file-dropzone">
+              <i class="ri-file-upload-line" style="font-size: 2.5rem; color: var(--mid-grey); display: block; margin-bottom: 0.75rem;"></i>
+              <p style="color: var(--mid-grey); margin-bottom: 0.5rem;">Drag and drop a PDF here, or click to browse</p>
+              <p style="font-size: 0.75rem; color: var(--mid-grey);">Max file size: 20MB</p>
+              <input type="file" accept=".pdf" style="display: none;">
+            </div>
+            <div class="file-preview" style="margin-top: 0.5rem; font-size: 0.8125rem;"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="pub-content">Article Content *</label>
+            <textarea id="pub-content" placeholder="Write the full article content here..." style="min-height: 400px;" required></textarea>
+          </div>
+
+          <div style="display: flex; gap: 1rem; justify-content: flex-end; margin-top: 1rem;">
+            <button type="button" class="btn btn-outline">Save as Draft</button>
+            <button type="submit" class="btn btn-primary"><i class="ri-check-line"></i> Publish</button>
+          </div>
+        </form>
+      </div>
+    </main>
+  </div>
+  <script src="../js/main.js"></script>
+</body>
+</html>

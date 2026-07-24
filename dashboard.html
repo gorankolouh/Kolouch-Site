@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — Admin — Goran Kolouch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .admin-wrapper { display: flex; min-height: 100vh; }
+    .admin-content { flex: 1; margin-left: 260px; padding: 2rem; background: var(--light-grey); min-height: 100vh; }
+    .admin-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-bottom: 2rem; }
+    .admin-stat-card { background: var(--white); padding: 1.5rem; border-radius: var(--radius-lg); border: 1px solid var(--border-grey); }
+    .admin-stat-card .number { font-family: var(--font-serif); font-size: 2rem; font-weight: 600; color: var(--black); }
+    .admin-stat-card .label { font-size: 0.8125rem; color: var(--mid-grey); margin-top: 0.25rem; }
+    @media (max-width: 1024px) {
+      .admin-sidebar { display: none; }
+      .admin-content { margin-left: 0; }
+      .admin-stats { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+
+<meta property="og:title" content="Goran Kolouch">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="admin-page">
+  <div class="admin-wrapper">
+    <aside class="admin-sidebar">
+      <div style="padding: 0 1.5rem 1.5rem; border-bottom: 1px solid var(--border-grey); margin-bottom: 1rem;">
+        <a href="../index.html" class="nav-logo" style="font-size: 1.125rem;">Goran<span>.</span></a>
+        <div style="font-size: 0.75rem; color: var(--mid-grey); margin-top: 0.25rem;">Content Management</div>
+      </div>
+      <a href="dashboard.html" class="active"><i class="ri-dashboard-line"></i> Dashboard</a>
+      <a href="publications.html"><i class="ri-article-line"></i> Publications</a>
+      <a href="media.html"><i class="ri-image-line"></i> Media</a>
+      <a href="categories.html"><i class="ri-folder-line"></i> Categories</a>
+      <a href="settings.html"><i class="ri-settings-3-line"></i> Settings</a>
+      <div style="margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--border-grey);">
+        <a href="#" class="admin-logout"><i class="ri-logout-box-line"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="admin-content">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+        <div>
+          <h1 style="font-size: 1.5rem;">Dashboard</h1>
+          <p style="color: var(--mid-grey); font-size: 0.9375rem;">Overview of your website content and activity.</p>
+        </div>
+        <a href="publications-new.html" class="btn btn-primary"><i class="ri-add-line"></i> New Publication</a>
+      </div>
+
+      <div class="admin-stats">
+        <div class="admin-stat-card">
+          <div class="number">52</div>
+          <div class="label">Total Publications</div>
+        </div>
+        <div class="admin-stat-card">
+          <div class="number">12</div>
+          <div class="label">Research Projects</div>
+        </div>
+        <div class="admin-stat-card">
+          <div class="number">8</div>
+          <div class="label">Media Items</div>
+        </div>
+        <div class="admin-stat-card">
+          <div class="number">1,247</div>
+          <div class="label">Newsletter Subscribers</div>
+        </div>
+      </div>
+
+      <div class="admin-card">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+          <h3 style="font-size: 1.125rem;">Recent Publications</h3>
+          <a href="publications.html" style="font-size: 0.875rem; color: var(--gold);">View All</a>
+        </div>
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Category</th>
+              <th>Date</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="font-weight: 500;">The Erosion of Judicial Independence...</td>
+              <td><span class="tag">Law</span></td>
+              <td>Mar 15, 2026</td>
+              <td><span style="color: #27ae60; font-size: 0.8125rem;"><i class="ri-checkbox-circle-line"></i> Published</span></td>
+              <td>
+                <a href="#" class="admin-btn admin-btn-edit">Edit</a>
+                <a href="#" class="admin-btn admin-btn-delete">Delete</a>
+              </td>
+            </tr>
+            <tr>
+              <td style="font-weight: 500;">Algorithmic Accountability: Regulating AI...</td>
+              <td><span class="tag">Technology</span></td>
+              <td>Feb 28, 2026</td>
+              <td><span style="color: #27ae60; font-size: 0.8125rem;"><i class="ri-checkbox-circle-line"></i> Published</span></td>
+              <td>
+                <a href="#" class="admin-btn admin-btn-edit">Edit</a>
+                <a href="#" class="admin-btn admin-btn-delete">Delete</a>
+              </td>
+            </tr>
+            <tr>
+              <td style="font-weight: 500;">Prison Reform and Human Dignity...</td>
+              <td><span class="tag">Criminal Justice</span></td>
+              <td>Jan 20, 2026</td>
+              <td><span style="color: #27ae60; font-size: 0.8125rem;"><i class="ri-checkbox-circle-line"></i> Published</span></td>
+              <td>
+                <a href="#" class="admin-btn admin-btn-edit">Edit</a>
+                <a href="#" class="admin-btn admin-btn-delete">Delete</a>
+              </td>
+            </tr>
+            <tr>
+              <td style="font-weight: 500;">Institutional Corruption: Beyond Individual...</td>
+              <td><span class="tag">Governance</span></td>
+              <td>Dec 10, 2025</td>
+              <td><span style="color: #f39c12; font-size: 0.8125rem;"><i class="ri-draft-line"></i> Draft</span></td>
+              <td>
+                <a href="#" class="admin-btn admin-btn-edit">Edit</a>
+                <a href="#" class="admin-btn admin-btn-delete">Delete</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="admin-card">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+          <h3 style="font-size: 1.125rem;">Quick Actions</h3>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem;">
+          <a href="publications-new.html" class="card" style="padding: 1.5rem; text-align: center; text-decoration: none;">
+            <i class="ri-file-add-line" style="font-size: 2rem; color: var(--gold); margin-bottom: 0.75rem; display: block;"></i>
+            <div style="font-weight: 600; color: var(--black);">New Publication</div>
+            <div style="font-size: 0.8125rem; color: var(--mid-grey);">Create a new research article</div>
+          </a>
+          <a href="media-upload.html" class="card" style="padding: 1.5rem; text-align: center; text-decoration: none;">
+            <i class="ri-image-add-line" style="font-size: 2rem; color: var(--deep-blue); margin-bottom: 0.75rem; display: block;"></i>
+            <div style="font-weight: 600; color: var(--black);">Upload Media</div>
+            <div style="font-size: 0.8125rem; color: var(--mid-grey);">Add images or videos</div>
+          </a>
+          <a href="categories.html" class="card" style="padding: 1.5rem; text-align: center; text-decoration: none;">
+            <i class="ri-folder-add-line" style="font-size: 2rem; color: var(--gold); margin-bottom: 0.75rem; display: block;"></i>
+            <div style="font-weight: 600; color: var(--black);">Manage Categories</div>
+            <div style="font-size: 0.8125rem; color: var(--mid-grey);">Edit research categories</div>
+          </a>
+          <a href="settings.html" class="card" style="padding: 1.5rem; text-align: center; text-decoration: none;">
+            <i class="ri-settings-3-line" style="font-size: 2rem; color: var(--deep-blue); margin-bottom: 0.75rem; display: block;"></i>
+            <div style="font-weight: 600; color: var(--black);">Site Settings</div>
+            <div style="font-size: 0.8125rem; color: var(--mid-grey);">Configure website options</div>
+          </a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../js/main.js"></script>
+</body>
+</html>
